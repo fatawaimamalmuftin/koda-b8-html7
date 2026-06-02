@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Grid</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+
+        .borTes {
+            border: 2px solid red;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(251, 246, 235);
+            vertical-align: middle;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .calculate {
+            margin-top: 100px;
+            width: 320px;
+            background-color: rgb(251, 246, 235);
+            border: 5px solid rgb(32, 32, 32);
+            border-radius: 20px;
+        }
+
+        .lyr {
+            border-radius: 15px 15px 0 0;
+            padding: 30px 20px;
+            height: 140px;
+            display: flex;
+            flex-direction: column;
+            text-align: right;
+        }
+
+        .hasil {
+            font-size: 42px;
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+
+        .proses {
+            font-size: 16px;
+            color: rgba(32, 32, 32, 0.6);
+        }
+
+        .keypad {
+            background-color: rgb(166, 240, 210);
+            border-top: 3px solid rgb(32, 32, 32);
+            padding: 20px;
+            border-radius: 20px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .btn {
+            background-color: rgb(255, 253, 249);
+            border: 2px solid rgb(32, 32, 32);
+            border-radius: 12px;
+            padding: 15px 0;
+            font-size: 14px;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.1s ease;
+        }
+
+        .btn-result {
+            grid-column: span 2;
+            font-size: 12px;
+        }
+
+        .btn:active {
+            transform: scale(0.89);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="calculate borTes">
+        <div class="lyr borTes">
+            <div class="hasil borTes">600</div>
+            <div class="proses borTes">400+200</div>
+        </div>
+
+        <div class="keypad borTes">
+            <div class="btn borTes">DEL</div>
+            <div class="btn borTes">LOG</div>
+            <div class="btn borTes">ans</div>
+            <div class="btn borTes">÷</div>
+
+            <div class="btn borTes">1</div>
+            <div class="btn borTes">2</div>
+            <div class="btn borTes">3</div>
+            <div class="btn borTes">×</div>
+
+            <div class="btn borTes">4</div>
+            <div class="btn borTes">5</div>
+            <div class="btn borTes">6</div>
+            <div class="btn borTes">+</div>
+
+            <div class="btn borTes">7</div>
+            <div class="btn borTes">8</div>
+            <div class="btn borTes">9</div>
+            <div class="btn borTes">-</div>
+
+            <div class="btn btn-result borTes">RESULT</div>
+            <div class="btn borTes">0</div>
+            <div class="btn borTes">,</div>
+        </div>
+    </div>
+
+</body>
+
+</html>
