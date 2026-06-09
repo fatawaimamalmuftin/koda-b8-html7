@@ -86,6 +86,7 @@
             transform: scale(0.89);
         }
     </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 </head>
 
 <body>
@@ -104,31 +105,45 @@
         </div>
 
         <div class="keypad borTes">
-            <div class="btn borTes">DEL</div>
-            <div class="btn borTes">LOG</div>
-            <div class="btn borTes">ans</div>
-            <div class="btn borTes">÷</div>
+            <button class="btn borTes">DEL</button>
+            <button class="btn borTes">LOG</button>
+            <button class="btn borTes">ans</button>
+            <button class="btn borTes">÷</button>
 
-            <div class="btn borTes">1</div>
-            <div class="btn borTes">2</div>
-            <div class="btn borTes">3</div>
-            <div class="btn borTes">×</div>
+            <button class="btn borTes">1</button>
+            <button class="btn borTes">2</button>
+            <button class="btn borTes">3</button>
+            <button class="btn borTes">×</button>
 
-            <div class="btn borTes">4</div>
-            <div class="btn borTes">5</div>
-            <div class="btn borTes">6</div>
-            <div class="btn borTes">+</div>
+            <button class="btn borTes">4</button>
+            <button class="btn borTes">5</button>
+            <button class="btn borTes">6</button>
+            <button class="btn borTes">+</button>
 
-            <div class="btn borTes">7</div>
-            <div class="btn borTes">8</div>
-            <div class="btn borTes">9</div>
-            <div class="btn borTes">-</div>
+            <button class="btn borTes">7</button>
+            <button class="btn borTes">8</button>
+            <button class="btn borTes">9</button>
+            <button class="btn borTes">-</button>
 
-            <div class="btn btn-result borTes">RESULT</div>
-            <div class="btn borTes">0</div>
-            <div class="btn borTes">,</div>
+            <button class="btn btn-result borTes">RESULT</button>
+            <button class="btn borTes">0</button>
+            <button class="btn borTes">,</button>
         </div>
     </div>
+
+    <script>
+        $(document).ready(function () {
+            let stringproses = "";
+
+            $(document).ready(function () {
+                let stringproses = "";
+
+                $(".btn").click(function () {
+                    
+                })
+            });
+        });
+    </script>
 
 </body>
 
