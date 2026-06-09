@@ -100,8 +100,8 @@
 
     <div class="calculate borTes">
         <div class="lyr borTes">
-            <div class="hasil borTes">600</div>
-            <div class="proses borTes">400+200</div>
+            <div class="hasil borTes">0</div>
+            <div class="proses borTes">0</div>
         </div>
 
         <div class="keypad borTes">
@@ -133,18 +133,15 @@
 
     <script>
         $(document).ready(function () {
-            let stringproses = "";
+            let rumus = "";
 
-            $(document).ready(function () {
-                let stringproses = "";
-
-                $(".btn").click(function () {
-                    
-                })
+            $(".btn").click(function () {
+                let tombol = $(this).text();
+                rumus += tombol;
+                $(".proses").text(rumus);
             });
         });
     </script>
-
 </body>
 
 </html>
