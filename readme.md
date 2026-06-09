@@ -17,4 +17,6 @@ Proyek ini terinspirasi dari desain berikut:
 6. masukan isi value string dari btn yg click
 7. bikin kondisi karn berkalian di program * dan manusia x dan bagi di sistem / di manusia ÷ 
 8. lalu di masukan variabel hitung untuk di operasikan dan di appent ke dalam class .hasil
-9. kondisi tombol del menjadikan 0 layar degnan .text(~)
+9. kondisi tombol del menjadikan 0 layar degnan .text()
+
+<video controls src="20260609-0811-11.0488466.mp4" title="results calculate process"></video>
