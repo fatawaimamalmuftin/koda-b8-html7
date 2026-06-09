@@ -137,8 +137,22 @@
 
             $(".btn").click(function () {
                 let tombol = $(this).text();
-                rumus += tombol;
-                $(".proses").text(rumus);
+                // rumus += tombol;
+                // $(".proses").text(rumus);
+
+                if (tombol === "RESULT") {
+                    let hitung = rumus.replace(/×/g, "*").replace(/÷/g, "/");
+                    $(".hasil").text(eval(hitung));
+                }
+                else if (tombol === "DEL") {
+                    rumus = "";
+                    $(".proses").text("0");
+                    $(".hasil").text("0");
+                }
+                else {
+                    rumus += tombol;
+                    $(".proses").text(rumus);
+                }
             });
         });
     </script>
