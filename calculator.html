@@ -10,7 +10,7 @@
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: Arial, sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             font-weight: bold;
         }
 
@@ -21,22 +21,25 @@
 
         body {
             background-color: rgb(251, 246, 235);
-            vertical-align: middle;
             text-align: center;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
+            gap: 25px;
+            padding: 25px;
+            min-height: 100vh;
         }
 
         .calculate {
-            margin-top: 100px;
-            width: 320px;
+            width: 100%;
+            max-width: 320px;
             background-color: rgb(251, 246, 235);
             border: 5px solid rgb(32, 32, 32);
             border-radius: 20px;
         }
 
-        .lyr {
+        .screen {
             border-radius: 15px 15px 0 0;
             padding: 30px 20px;
             height: 140px;
@@ -90,16 +93,15 @@
 </head>
 
 <body>
-
-    <p>
+    <div>
         <a href="https://jigsaw.w3.org/css-validator/check/referer">
             <img style="border:0;width:88px;height:31px" src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
                 alt="Valid CSS!" />
         </a>
-    </p>
+    </div>
 
     <div class="calculate borTes">
-        <div class="lyr borTes">
+        <div class="screen borTes">
             <div class="hasil borTes">0</div>
             <div class="proses borTes">0</div>
         </div>
@@ -137,8 +139,6 @@
 
             $(".btn").click(function () {
                 let tombol = $(this).text();
-                // rumus += tombol;
-                // $(".proses").text(rumus);
 
                 if (tombol === "RESULT") {
                     let hitung = rumus.replace(/×/g, "*").replace(/÷/g, "/");
